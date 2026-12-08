@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "name": "Chroma UI",
+  "description": "Material 3 Expressive React Design System with dynamic HCT color architecture and accessible Radix primitives.",
+  "url": "https://chroma-ui-theta.vercel.app/",
+  "documentation": "https://chroma-ui-theta.vercel.app/llms.txt",
+  "resources": [
+    {
+      "name": "Component Showcase",
+      "type": "web",
+      "url": "https://chroma-ui-theta.vercel.app/"
+    },
+    {
+      "name": "LLM Guide",
+      "type": "markdown",
+      "url": "https://chroma-ui-theta.vercel.app/llms.txt"
+    },
+    {
+      "name": "Sitemap",
+      "type": "xml",
+      "url": "https://chroma-ui-theta.vercel.app/sitemap.xml"
+    }
+  ]
+}

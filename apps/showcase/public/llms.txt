@@ -1,0 +1,18 @@
+# Chroma UI (`@chroma-ui/react`)
+
+> Material 3 & Material 3 Expressive React Design System powered by dynamic HCT color generation, tonal surface elevation, and accessible Radix UI primitives.
+
+## Overview
+
+- **Live Showcase:** https://chroma-ui-theta.vercel.app/
+- **Package:** `@chroma-ui/react` (MIT)
+- **Capabilities:**
+  - Dynamic HCT Color Engine (`generateTheme`, `ThemeProvider`, scoped content theming)
+  - 30-style Typography scale (`Google Sans Flex`) and variable `Material Symbols Rounded`
+  - 38+ accessible components including `Button`, `SplitButton`, `FABMenu`, `Slider` (standard, stepped, centered), `LinearProgress` & `CircularProgress` (flat & wavy), `LoadingIndicator`, `Switch`, `Tabs`, `List`, `Carousel`, `NavigationBar`, `NavigationRail`, `NavigationDrawer`, `DatePicker`, `TimePicker`, `Dialog`, `Sheet`, and `Toast`.
+
+## Documentation & Discovery
+
+- [Sitemap](https://chroma-ui-theta.vercel.app/sitemap.xml)
+- [Robots](https://chroma-ui-theta.vercel.app/robots.txt)
+- [Agentic Resource Discovery](https://chroma-ui-theta.vercel.app/.well-known/ard.json)

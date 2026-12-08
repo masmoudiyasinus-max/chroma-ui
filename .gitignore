@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+.vercel/
+*.tsbuildinfo
+.env
+.env.local
+coverage/
+
+.vercel

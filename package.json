@@ -1,0 +1,14 @@
+{
+  "name": "chroma-ui-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "pnpm --filter @chroma-ui/showcase dev",
+    "build": "pnpm --filter @chroma-ui/react build && pnpm --filter @chroma-ui/showcase build",
+    "build:lib": "pnpm --filter @chroma-ui/react build",
+    "test": "pnpm --filter @chroma-ui/react test",
+    "typecheck": "pnpm build:lib && pnpm --filter @chroma-ui/react typecheck && pnpm --filter @chroma-ui/showcase typecheck",
+    "lint": "biome check .",
+    "deploy": "vercel --prod"
+  }
+}

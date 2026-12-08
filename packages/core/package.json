@@ -1,0 +1,59 @@
+{
+  "name": "@chroma-ui/react",
+  "version": "0.1.0",
+  "description": "Custom modern React design system with dynamic HCT color architecture and accessible Radix primitives.",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "design-system",
+    "material-3",
+    "hct",
+    "radix-ui",
+    "components",
+    "tokens"
+  ],
+  "sideEffects": [
+    "./dist/styles.css"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean && node scripts/copy-css.mjs",
+    "dev": "tsup src/index.ts --format esm --dts --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@material/material-color-utilities": "^0.3.0",
+    "lucide-react": "^0.511.0",
+    "radix-ui": "^1.4.2"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0",
+    "react-dom": "^18.2.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "jsdom": "^26.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}
