@@ -4,6 +4,7 @@ import './showcase.css';
 import { applyThemeToElement, ThemeProvider, ToastProvider } from '@chroma-ui/react';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
+import { Analytics } from '@vercel/analytics/react';
 import { App } from './App.js';
 
 const INITIAL_THEME = {
@@ -34,6 +35,7 @@ if (rootEl) {
         <ToastProvider>
           <App />
         </ToastProvider>
+        <Analytics />
       </ThemeProvider>
     </StrictMode>,
   );
